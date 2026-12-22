@@ -1,0 +1,815 @@
+{
+  "description": "Frozen chronological water-wash interval partition indices for PHM North America 2025 (Supplementary Table S13).",
+  "snapshots_averaged": [
+    6,
+    7,
+    8
+  ],
+  "feature_columns": [
+    "Sensed_Altitude",
+    "Sensed_Mach",
+    "Sensed_Pamb",
+    "Sensed_Pt2",
+    "Sensed_TAT",
+    "Sensed_WFuel",
+    "Sensed_VAFN",
+    "Sensed_VBV",
+    "Sensed_Fan_Speed",
+    "Sensed_Core_Speed",
+    "Sensed_T25",
+    "Sensed_T3",
+    "Sensed_Ps3",
+    "Sensed_T45",
+    "Sensed_P25",
+    "Sensed_T5"
+  ],
+  "split_rule": "each ESN sorted by interval first cycle; floor(0.8*N) outer training; remaining test",
+  "validation_rule": "last 20% of outer training intervals per ESN; floor(0.8*N_train) inner fitting",
+  "final_refit_rule": "fresh initialization on complete outer 80% for the inner-validation-selected epoch count",
+  "official_training_csv_sha256": "35351462f302fab70a7cdf1e20b6494842182d6f39fe3d2cbf554ca92d7bfe51",
+  "target_scales": {
+    "selection_inner_train_max_horizon": 1120.0,
+    "refit_development_max_horizon": 1160.0,
+    "test_max_horizon": 1070.0
+  },
+  "engine_splits": [
+    {
+      "esn": 101,
+      "complete_intervals": 21,
+      "train_pool": 16,
+      "inner_train": 12,
+      "inner_validation": 4,
+      "test": 5,
+      "training_last_cycle": 15820,
+      "test_first_cycle": 15830
+    },
+    {
+      "esn": 102,
+      "complete_intervals": 20,
+      "train_pool": 16,
+      "inner_train": 12,
+      "inner_validation": 4,
+      "test": 4,
+      "training_last_cycle": 16080,
+      "test_first_cycle": 16090
+    },
+    {
+      "esn": 103,
+      "complete_intervals": 21,
+      "train_pool": 16,
+      "inner_train": 12,
+      "inner_validation": 4,
+      "test": 5,
+      "training_last_cycle": 16060,
+      "test_first_cycle": 16070
+    },
+    {
+      "esn": 104,
+      "complete_intervals": 21,
+      "train_pool": 16,
+      "inner_train": 12,
+      "inner_validation": 4,
+      "test": 5,
+      "training_last_cycle": 15580,
+      "test_first_cycle": 15590
+    }
+  ],
+  "inner_train_ids": [
+    "ESN101_WW_0",
+    "ESN101_WW_1",
+    "ESN101_WW_2",
+    "ESN101_WW_3",
+    "ESN101_WW_4",
+    "ESN101_WW_5",
+    "ESN101_WW_6",
+    "ESN101_WW_7",
+    "ESN101_WW_8",
+    "ESN101_WW_9",
+    "ESN101_WW_10",
+    "ESN101_WW_11",
+    "ESN102_WW_0",
+    "ESN102_WW_1",
+    "ESN102_WW_2",
+    "ESN102_WW_3",
+    "ESN102_WW_4",
+    "ESN102_WW_5",
+    "ESN102_WW_6",
+    "ESN102_WW_7",
+    "ESN102_WW_8",
+    "ESN102_WW_9",
+    "ESN102_WW_10",
+    "ESN102_WW_11",
+    "ESN103_WW_0",
+    "ESN103_WW_1",
+    "ESN103_WW_2",
+    "ESN103_WW_3",
+    "ESN103_WW_4",
+    "ESN103_WW_5",
+    "ESN103_WW_6",
+    "ESN103_WW_7",
+    "ESN103_WW_8",
+    "ESN103_WW_9",
+    "ESN103_WW_10",
+    "ESN103_WW_11",
+    "ESN104_WW_0",
+    "ESN104_WW_1",
+    "ESN104_WW_2",
+    "ESN104_WW_3",
+    "ESN104_WW_4",
+    "ESN104_WW_5",
+    "ESN104_WW_6",
+    "ESN104_WW_7",
+    "ESN104_WW_8",
+    "ESN104_WW_9",
+    "ESN104_WW_10",
+    "ESN104_WW_11"
+  ],
+  "validation_ids": [
+    "ESN101_WW_12",
+    "ESN101_WW_13",
+    "ESN101_WW_14",
+    "ESN101_WW_15",
+    "ESN102_WW_12",
+    "ESN102_WW_13",
+    "ESN102_WW_14",
+    "ESN102_WW_15",
+    "ESN103_WW_12",
+    "ESN103_WW_13",
+    "ESN103_WW_14",
+    "ESN103_WW_15",
+    "ESN104_WW_12",
+    "ESN104_WW_13",
+    "ESN104_WW_14",
+    "ESN104_WW_15"
+  ],
+  "development_ids": [
+    "ESN101_WW_0",
+    "ESN101_WW_1",
+    "ESN101_WW_2",
+    "ESN101_WW_3",
+    "ESN101_WW_4",
+    "ESN101_WW_5",
+    "ESN101_WW_6",
+    "ESN101_WW_7",
+    "ESN101_WW_8",
+    "ESN101_WW_9",
+    "ESN101_WW_10",
+    "ESN101_WW_11",
+    "ESN101_WW_12",
+    "ESN101_WW_13",
+    "ESN101_WW_14",
+    "ESN101_WW_15",
+    "ESN102_WW_0",
+    "ESN102_WW_1",
+    "ESN102_WW_2",
+    "ESN102_WW_3",
+    "ESN102_WW_4",
+    "ESN102_WW_5",
+    "ESN102_WW_6",
+    "ESN102_WW_7",
+    "ESN102_WW_8",
+    "ESN102_WW_9",
+    "ESN102_WW_10",
+    "ESN102_WW_11",
+    "ESN102_WW_12",
+    "ESN102_WW_13",
+    "ESN102_WW_14",
+    "ESN102_WW_15",
+    "ESN103_WW_0",
+    "ESN103_WW_1",
+    "ESN103_WW_2",
+    "ESN103_WW_3",
+    "ESN103_WW_4",
+    "ESN103_WW_5",
+    "ESN103_WW_6",
+    "ESN103_WW_7",
+    "ESN103_WW_8",
+    "ESN103_WW_9",
+    "ESN103_WW_10",
+    "ESN103_WW_11",
+    "ESN103_WW_12",
+    "ESN103_WW_13",
+    "ESN103_WW_14",
+    "ESN103_WW_15",
+    "ESN104_WW_0",
+    "ESN104_WW_1",
+    "ESN104_WW_2",
+    "ESN104_WW_3",
+    "ESN104_WW_4",
+    "ESN104_WW_5",
+    "ESN104_WW_6",
+    "ESN104_WW_7",
+    "ESN104_WW_8",
+    "ESN104_WW_9",
+    "ESN104_WW_10",
+    "ESN104_WW_11",
+    "ESN104_WW_12",
+    "ESN104_WW_13",
+    "ESN104_WW_14",
+    "ESN104_WW_15"
+  ],
+  "test_ids": [
+    "ESN101_WW_16",
+    "ESN101_WW_17",
+    "ESN101_WW_18",
+    "ESN101_WW_19",
+    "ESN101_WW_20",
+    "ESN102_WW_16",
+    "ESN102_WW_17",
+    "ESN102_WW_18",
+    "ESN102_WW_19",
+    "ESN103_WW_16",
+    "ESN103_WW_17",
+    "ESN103_WW_18",
+    "ESN103_WW_19",
+    "ESN103_WW_20",
+    "ESN104_WW_16",
+    "ESN104_WW_17",
+    "ESN104_WW_18",
+    "ESN104_WW_19",
+    "ESN104_WW_20"
+  ],
+  "intervals": [
+    {
+      "sample_id": "ESN101_WW_0",
+      "esn": 101,
+      "start_cycle": 0,
+      "end_cycle": 910,
+      "n_points": 92
+    },
+    {
+      "sample_id": "ESN101_WW_1",
+      "esn": 101,
+      "start_cycle": 920,
+      "end_cycle": 1810,
+      "n_points": 90
+    },
+    {
+      "sample_id": "ESN101_WW_2",
+      "esn": 101,
+      "start_cycle": 1820,
+      "end_cycle": 2930,
+      "n_points": 112
+    },
+    {
+      "sample_id": "ESN101_WW_3",
+      "esn": 101,
+      "start_cycle": 2940,
+      "end_cycle": 3960,
+      "n_points": 103
+    },
+    {
+      "sample_id": "ESN101_WW_4",
+      "esn": 101,
+      "start_cycle": 3970,
+      "end_cycle": 4900,
+      "n_points": 94
+    },
+    {
+      "sample_id": "ESN101_WW_5",
+      "esn": 101,
+      "start_cycle": 4910,
+      "end_cycle": 5770,
+      "n_points": 87
+    },
+    {
+      "sample_id": "ESN101_WW_6",
+      "esn": 101,
+      "start_cycle": 5780,
+      "end_cycle": 6760,
+      "n_points": 99
+    },
+    {
+      "sample_id": "ESN101_WW_7",
+      "esn": 101,
+      "start_cycle": 6770,
+      "end_cycle": 7770,
+      "n_points": 101
+    },
+    {
+      "sample_id": "ESN101_WW_8",
+      "esn": 101,
+      "start_cycle": 7780,
+      "end_cycle": 8840,
+      "n_points": 107
+    },
+    {
+      "sample_id": "ESN101_WW_9",
+      "esn": 101,
+      "start_cycle": 8850,
+      "end_cycle": 9870,
+      "n_points": 103
+    },
+    {
+      "sample_id": "ESN101_WW_10",
+      "esn": 101,
+      "start_cycle": 9880,
+      "end_cycle": 10750,
+      "n_points": 88
+    },
+    {
+      "sample_id": "ESN101_WW_11",
+      "esn": 101,
+      "start_cycle": 10760,
+      "end_cycle": 11810,
+      "n_points": 106
+    },
+    {
+      "sample_id": "ESN101_WW_12",
+      "esn": 101,
+      "start_cycle": 11820,
+      "end_cycle": 12860,
+      "n_points": 105
+    },
+    {
+      "sample_id": "ESN101_WW_13",
+      "esn": 101,
+      "start_cycle": 12870,
+      "end_cycle": 13750,
+      "n_points": 89
+    },
+    {
+      "sample_id": "ESN101_WW_14",
+      "esn": 101,
+      "start_cycle": 13760,
+      "end_cycle": 14660,
+      "n_points": 91
+    },
+    {
+      "sample_id": "ESN101_WW_15",
+      "esn": 101,
+      "start_cycle": 14670,
+      "end_cycle": 15820,
+      "n_points": 116
+    },
+    {
+      "sample_id": "ESN101_WW_16",
+      "esn": 101,
+      "start_cycle": 15830,
+      "end_cycle": 16860,
+      "n_points": 104
+    },
+    {
+      "sample_id": "ESN101_WW_17",
+      "esn": 101,
+      "start_cycle": 16870,
+      "end_cycle": 17900,
+      "n_points": 104
+    },
+    {
+      "sample_id": "ESN101_WW_18",
+      "esn": 101,
+      "start_cycle": 17910,
+      "end_cycle": 18890,
+      "n_points": 99
+    },
+    {
+      "sample_id": "ESN101_WW_19",
+      "esn": 101,
+      "start_cycle": 18900,
+      "end_cycle": 19850,
+      "n_points": 96
+    },
+    {
+      "sample_id": "ESN101_WW_20",
+      "esn": 101,
+      "start_cycle": 19860,
+      "end_cycle": 20000,
+      "n_points": 15
+    },
+    {
+      "sample_id": "ESN102_WW_0",
+      "esn": 102,
+      "start_cycle": 0,
+      "end_cycle": 1080,
+      "n_points": 109
+    },
+    {
+      "sample_id": "ESN102_WW_1",
+      "esn": 102,
+      "start_cycle": 1090,
+      "end_cycle": 2150,
+      "n_points": 107
+    },
+    {
+      "sample_id": "ESN102_WW_2",
+      "esn": 102,
+      "start_cycle": 2160,
+      "end_cycle": 3070,
+      "n_points": 92
+    },
+    {
+      "sample_id": "ESN102_WW_3",
+      "esn": 102,
+      "start_cycle": 3080,
+      "end_cycle": 4090,
+      "n_points": 102
+    },
+    {
+      "sample_id": "ESN102_WW_4",
+      "esn": 102,
+      "start_cycle": 4100,
+      "end_cycle": 5150,
+      "n_points": 106
+    },
+    {
+      "sample_id": "ESN102_WW_5",
+      "esn": 102,
+      "start_cycle": 5160,
+      "end_cycle": 6190,
+      "n_points": 104
+    },
+    {
+      "sample_id": "ESN102_WW_6",
+      "esn": 102,
+      "start_cycle": 6200,
+      "end_cycle": 7270,
+      "n_points": 108
+    },
+    {
+      "sample_id": "ESN102_WW_7",
+      "esn": 102,
+      "start_cycle": 7280,
+      "end_cycle": 8150,
+      "n_points": 88
+    },
+    {
+      "sample_id": "ESN102_WW_8",
+      "esn": 102,
+      "start_cycle": 8160,
+      "end_cycle": 9130,
+      "n_points": 98
+    },
+    {
+      "sample_id": "ESN102_WW_9",
+      "esn": 102,
+      "start_cycle": 9140,
+      "end_cycle": 10030,
+      "n_points": 90
+    },
+    {
+      "sample_id": "ESN102_WW_10",
+      "esn": 102,
+      "start_cycle": 10040,
+      "end_cycle": 10960,
+      "n_points": 93
+    },
+    {
+      "sample_id": "ESN102_WW_11",
+      "esn": 102,
+      "start_cycle": 10970,
+      "end_cycle": 11980,
+      "n_points": 102
+    },
+    {
+      "sample_id": "ESN102_WW_12",
+      "esn": 102,
+      "start_cycle": 11990,
+      "end_cycle": 13150,
+      "n_points": 117
+    },
+    {
+      "sample_id": "ESN102_WW_13",
+      "esn": 102,
+      "start_cycle": 13160,
+      "end_cycle": 13980,
+      "n_points": 83
+    },
+    {
+      "sample_id": "ESN102_WW_14",
+      "esn": 102,
+      "start_cycle": 13990,
+      "end_cycle": 15020,
+      "n_points": 104
+    },
+    {
+      "sample_id": "ESN102_WW_15",
+      "esn": 102,
+      "start_cycle": 15030,
+      "end_cycle": 16080,
+      "n_points": 106
+    },
+    {
+      "sample_id": "ESN102_WW_16",
+      "esn": 102,
+      "start_cycle": 16090,
+      "end_cycle": 17000,
+      "n_points": 92
+    },
+    {
+      "sample_id": "ESN102_WW_17",
+      "esn": 102,
+      "start_cycle": 17010,
+      "end_cycle": 18080,
+      "n_points": 108
+    },
+    {
+      "sample_id": "ESN102_WW_18",
+      "esn": 102,
+      "start_cycle": 18090,
+      "end_cycle": 19050,
+      "n_points": 97
+    },
+    {
+      "sample_id": "ESN102_WW_19",
+      "esn": 102,
+      "start_cycle": 19060,
+      "end_cycle": 20000,
+      "n_points": 95
+    },
+    {
+      "sample_id": "ESN103_WW_0",
+      "esn": 103,
+      "start_cycle": 0,
+      "end_cycle": 1020,
+      "n_points": 103
+    },
+    {
+      "sample_id": "ESN103_WW_1",
+      "esn": 103,
+      "start_cycle": 1030,
+      "end_cycle": 2130,
+      "n_points": 111
+    },
+    {
+      "sample_id": "ESN103_WW_2",
+      "esn": 103,
+      "start_cycle": 2140,
+      "end_cycle": 3130,
+      "n_points": 100
+    },
+    {
+      "sample_id": "ESN103_WW_3",
+      "esn": 103,
+      "start_cycle": 3140,
+      "end_cycle": 4060,
+      "n_points": 93
+    },
+    {
+      "sample_id": "ESN103_WW_4",
+      "esn": 103,
+      "start_cycle": 4070,
+      "end_cycle": 5080,
+      "n_points": 102
+    },
+    {
+      "sample_id": "ESN103_WW_5",
+      "esn": 103,
+      "start_cycle": 5090,
+      "end_cycle": 6150,
+      "n_points": 107
+    },
+    {
+      "sample_id": "ESN103_WW_6",
+      "esn": 103,
+      "start_cycle": 6160,
+      "end_cycle": 7090,
+      "n_points": 94
+    },
+    {
+      "sample_id": "ESN103_WW_7",
+      "esn": 103,
+      "start_cycle": 7100,
+      "end_cycle": 8080,
+      "n_points": 99
+    },
+    {
+      "sample_id": "ESN103_WW_8",
+      "esn": 103,
+      "start_cycle": 8090,
+      "end_cycle": 9040,
+      "n_points": 96
+    },
+    {
+      "sample_id": "ESN103_WW_9",
+      "esn": 103,
+      "start_cycle": 9050,
+      "end_cycle": 10110,
+      "n_points": 107
+    },
+    {
+      "sample_id": "ESN103_WW_10",
+      "esn": 103,
+      "start_cycle": 10120,
+      "end_cycle": 11240,
+      "n_points": 113
+    },
+    {
+      "sample_id": "ESN103_WW_11",
+      "esn": 103,
+      "start_cycle": 11250,
+      "end_cycle": 12220,
+      "n_points": 98
+    },
+    {
+      "sample_id": "ESN103_WW_12",
+      "esn": 103,
+      "start_cycle": 12230,
+      "end_cycle": 13220,
+      "n_points": 100
+    },
+    {
+      "sample_id": "ESN103_WW_13",
+      "esn": 103,
+      "start_cycle": 13230,
+      "end_cycle": 14130,
+      "n_points": 91
+    },
+    {
+      "sample_id": "ESN103_WW_14",
+      "esn": 103,
+      "start_cycle": 14140,
+      "end_cycle": 15050,
+      "n_points": 92
+    },
+    {
+      "sample_id": "ESN103_WW_15",
+      "esn": 103,
+      "start_cycle": 15060,
+      "end_cycle": 16060,
+      "n_points": 101
+    },
+    {
+      "sample_id": "ESN103_WW_16",
+      "esn": 103,
+      "start_cycle": 16070,
+      "end_cycle": 16930,
+      "n_points": 87
+    },
+    {
+      "sample_id": "ESN103_WW_17",
+      "esn": 103,
+      "start_cycle": 16940,
+      "end_cycle": 17980,
+      "n_points": 105
+    },
+    {
+      "sample_id": "ESN103_WW_18",
+      "esn": 103,
+      "start_cycle": 17990,
+      "end_cycle": 19030,
+      "n_points": 105
+    },
+    {
+      "sample_id": "ESN103_WW_19",
+      "esn": 103,
+      "start_cycle": 19040,
+      "end_cycle": 19980,
+      "n_points": 95
+    },
+    {
+      "sample_id": "ESN103_WW_20",
+      "esn": 103,
+      "start_cycle": 19990,
+      "end_cycle": 20000,
+      "n_points": 2
+    },
+    {
+      "sample_id": "ESN104_WW_0",
+      "esn": 104,
+      "start_cycle": 0,
+      "end_cycle": 1000,
+      "n_points": 101
+    },
+    {
+      "sample_id": "ESN104_WW_1",
+      "esn": 104,
+      "start_cycle": 1010,
+      "end_cycle": 2040,
+      "n_points": 104
+    },
+    {
+      "sample_id": "ESN104_WW_2",
+      "esn": 104,
+      "start_cycle": 2050,
+      "end_cycle": 2980,
+      "n_points": 94
+    },
+    {
+      "sample_id": "ESN104_WW_3",
+      "esn": 104,
+      "start_cycle": 2990,
+      "end_cycle": 3900,
+      "n_points": 92
+    },
+    {
+      "sample_id": "ESN104_WW_4",
+      "esn": 104,
+      "start_cycle": 3910,
+      "end_cycle": 4850,
+      "n_points": 95
+    },
+    {
+      "sample_id": "ESN104_WW_5",
+      "esn": 104,
+      "start_cycle": 4860,
+      "end_cycle": 5780,
+      "n_points": 93
+    },
+    {
+      "sample_id": "ESN104_WW_6",
+      "esn": 104,
+      "start_cycle": 5790,
+      "end_cycle": 6720,
+      "n_points": 94
+    },
+    {
+      "sample_id": "ESN104_WW_7",
+      "esn": 104,
+      "start_cycle": 6730,
+      "end_cycle": 7710,
+      "n_points": 99
+    },
+    {
+      "sample_id": "ESN104_WW_8",
+      "esn": 104,
+      "start_cycle": 7720,
+      "end_cycle": 8760,
+      "n_points": 105
+    },
+    {
+      "sample_id": "ESN104_WW_9",
+      "esn": 104,
+      "start_cycle": 8770,
+      "end_cycle": 9710,
+      "n_points": 95
+    },
+    {
+      "sample_id": "ESN104_WW_10",
+      "esn": 104,
+      "start_cycle": 9720,
+      "end_cycle": 10600,
+      "n_points": 89
+    },
+    {
+      "sample_id": "ESN104_WW_11",
+      "esn": 104,
+      "start_cycle": 10610,
+      "end_cycle": 11560,
+      "n_points": 96
+    },
+    {
+      "sample_id": "ESN104_WW_12",
+      "esn": 104,
+      "start_cycle": 11570,
+      "end_cycle": 12600,
+      "n_points": 104
+    },
+    {
+      "sample_id": "ESN104_WW_13",
+      "esn": 104,
+      "start_cycle": 12610,
+      "end_cycle": 13580,
+      "n_points": 98
+    },
+    {
+      "sample_id": "ESN104_WW_14",
+      "esn": 104,
+      "start_cycle": 13590,
+      "end_cycle": 14620,
+      "n_points": 104
+    },
+    {
+      "sample_id": "ESN104_WW_15",
+      "esn": 104,
+      "start_cycle": 14630,
+      "end_cycle": 15580,
+      "n_points": 96
+    },
+    {
+      "sample_id": "ESN104_WW_16",
+      "esn": 104,
+      "start_cycle": 15590,
+      "end_cycle": 16650,
+      "n_points": 107
+    },
+    {
+      "sample_id": "ESN104_WW_17",
+      "esn": 104,
+      "start_cycle": 16660,
+      "end_cycle": 17720,
+      "n_points": 107
+    },
+    {
+      "sample_id": "ESN104_WW_18",
+      "esn": 104,
+      "start_cycle": 17730,
+      "end_cycle": 18690,
+      "n_points": 97
+    },
+    {
+      "sample_id": "ESN104_WW_19",
+      "esn": 104,
+      "start_cycle": 18700,
+      "end_cycle": 19600,
+      "n_points": 91
+    },
+    {
+      "sample_id": "ESN104_WW_20",
+      "esn": 104,
+      "start_cycle": 19610,
+      "end_cycle": 20000,
+      "n_points": 40
+    }
+  ]
+}
